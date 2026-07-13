@@ -1,0 +1,6 @@
+{
+  "name": "Manajemen Panca Tertib Satpol PP",
+  "description": "Aplikasi manajemen gerakan Panca Tertib Satpol PP melalui program BERKAT (Bergerak Bersama Masyarakat) dan BERKAH (Bergerak Bersama Sekolah) dengan integrasi Google Sheets dan Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
